@@ -188,7 +188,6 @@ finance-management/
 
 ## Current Limitations
 
-- Duplicate submissions are not prevented at the database level.
 - Transactions are currently listed, not edited or deleted through the shown API.
 - Client-side pagination only covers records returned by the GET request.
 - The shown API does not include user authentication or authorization.
